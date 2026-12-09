@@ -1,0 +1,27 @@
+{
+  "name": "llms-ink",
+  "displayName": "llms.ink",
+  "version": "0.4.0",
+  "description": "Read public sites, docs, GitHub repos, PDFs and videos as llms.txt with citations; take timestamped video notes and fix your site’s llms.txt.",
+  "author": {
+    "name": "Lucas Espindola",
+    "url": "https://lucasespindola.com"
+  },
+  "homepage": "https://llms.ink/workflows/",
+  "repository": "https://github.com/lukax/llms-ink-plugin",
+  "license": "MIT",
+  "keywords": [
+    "llms.txt",
+    "documentation",
+    "context",
+    "markdown",
+    "mcp",
+    "dependencies",
+    "video"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://llms.ink/docs/",
+  "supportUrl": "https://llms.ink/contact/",
+  "privacyPolicyUrl": "https://llms.ink/about/#privacy",
+  "termsOfServiceUrl": "https://llms.ink/terms/"
+}
