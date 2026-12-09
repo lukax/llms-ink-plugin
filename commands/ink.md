@@ -1,7 +1,6 @@
 ---
 description: Read a public link through llms.ink (index, or full content with "full")
 argument-hint: <url> [full]
-allowed-tools: WebFetch(domain:llms.ink)
 ---
 
 Read a public link through llms.ink. Arguments: $ARGUMENTS
