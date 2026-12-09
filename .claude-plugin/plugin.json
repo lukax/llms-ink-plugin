@@ -1,7 +1,7 @@
 {
   "name": "llms-ink",
   "displayName": "llms.ink",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Read public sites, docs, GitHub repos, PDFs and videos as llms.txt with citations; take timestamped video notes and fix your site’s llms.txt.",
   "author": {
     "name": "Lucas Espindola",
